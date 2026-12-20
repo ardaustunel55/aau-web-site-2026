@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
-  base: '/AAU_Web_Sitesi/',
+  base: '/aau-web-site-2026/',
   build: {
     outDir: 'dist',
     assetsInlineLimit: 4096,
