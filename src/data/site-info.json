@@ -1,0 +1,41 @@
+{
+  "appName": "AAU Kurulum Asistanı",
+  "shortName": "AAU",
+  "version": "2.0.0",
+  "license": "MIT",
+  "siteUrl": "https://ardaustunel55.github.io/AAU_Web_Sitesi/",
+  "desktopRepoUrl": "https://github.com/ardaustunel55/AAU_Kurulum_Asistani",
+  "webRepoUrl": "https://github.com/ardaustunel55/AAU_Web_Sitesi",
+  "issuesUrl": "https://github.com/ardaustunel55/AAU_Kurulum_Asistani/issues/new",
+  "licenseUrl": "https://github.com/ardaustunel55/AAU_Kurulum_Asistani/blob/master/LICENSE",
+  "installCommand": "irm https://raw.githubusercontent.com/ardaustunel55/AAU_Kurulum_Asistani/master/Start-AAU.ps1 | iex",
+  "developer": {
+    "name": "Ali Arda Üstünel",
+    "role": {
+      "tr": "Geliştirici",
+      "en": "Developer"
+    },
+    "bio": {
+      "tr": "Windows otomasyonları, sistem araçları ve sade arayüzler üzerine çalışıyorum.",
+      "en": "Building practical Windows utilities, automation scripts, and clean interfaces."
+    },
+    "initials": "AÜ",
+    "photo": "images/developer.png",
+    "github": "https://github.com/ardaustunel55",
+    "instagram": "https://www.instagram.com/arda.ustunel_55",
+    "linkedin": "https://www.linkedin.com/in/ali-arda-%C3%BCst%C3%BCnel-14b9132b"
+  },
+  "social": {
+    "instagram": "https://www.instagram.com/aaukurulumasistani?utm_source=ig_web_button_share_sheet&bqrl=ZDNlZDc0MzIxNw=="
+  },
+  "contact": {
+    "provider": "formspree",
+    "endpoints": [
+      "https://formspree.io/f/xjyrakqv"
+    ]
+  },
+  "analytics": {
+    "provider": "goatcounter",
+    "endpoint": ""
+  }
+}

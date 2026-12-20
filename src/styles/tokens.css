@@ -1,0 +1,56 @@
+:root {
+  color-scheme: dark;
+
+  /* ===================================================
+     Palette — Lacivert / Krem / Gök Mavisi
+     #16233F · #F3ECDF · #5B9BF8
+     =================================================== */
+  --navy-deep: #080e1c;
+  --bg-base: #0d1629;
+  --bg-surface: #0a1122;
+  --bg-elevated: #14213d;
+  --bg-card: rgba(19, 31, 56, 0.62);
+  --bg-card-solid: #0a1224;
+  --bg-card-hover: rgba(24, 39, 70, 0.78);
+  --bg-terminal: #070d1a;
+
+  /* Text Hierarchy — Crisp High-Contrast White */
+  --text-primary: #f8fafc;
+  --text-secondary: rgba(241, 245, 249, 0.8);
+  --text-muted: rgba(226, 232, 240, 0.62);
+
+  /* Focal Accent — Harmonious Blue Tones */
+  --accent: #5b9bf8;
+  --accent-hover: #7ab0ff;
+  --accent-ink: #0c1426;
+  --accent-soft: rgba(91, 155, 248, 0.14);
+  --accent-border: rgba(91, 155, 248, 0.44);
+  --accent-ice: #9ec5fe;
+
+  /* Functional Feedback Only */
+  --status-ok: #5ed39f;
+  --status-ok-soft: rgba(94, 211, 159, 0.14);
+  --status-ok-border: rgba(94, 211, 159, 0.42);
+  --status-warn: #f4c16a;
+  --status-err: #ff8c82;
+
+  /* Minimal Hairlines */
+  --border-subtle: rgba(248, 250, 252, 0.12);
+  --border-strong: rgba(248, 250, 252, 0.24);
+
+  /* Apple-Style Typography Stack */
+  --font-display: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Inter', system-ui, 'Segoe UI', sans-serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', system-ui, 'Segoe UI', sans-serif;
+  --font-mono: 'SF Mono', ui-monospace, 'JetBrains Mono', Consolas, monospace;
+
+  /* Spacing & Shape */
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --container-max: 1120px;
+  --header-height: 68px;
+
+  /* Quiet Depth */
+  --shadow-soft: 0 12px 32px rgba(6, 10, 22, 0.34);
+  --shadow-frame: 0 24px 60px rgba(6, 10, 22, 0.48), 0 0 0 1px rgba(243, 236, 223, 0.1);
+}

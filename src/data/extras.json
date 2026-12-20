@@ -1,0 +1,64 @@
+{
+  "version": "2.0.0",
+  "date": "2026-11-27",
+  "summary": {
+    "tr": [
+      "Format Sonrası Sihirbazı ([21]): Geri yükleme noktası, debloat, arayüz ve güç ayarlarını 5 adımda tamamlar.",
+      "Debloat & Gizlilik Merkezi ([22]): Gereksiz yerleşik uygulamaları kaldırır, telemetri ve reklam süreçlerini kapatır.",
+      "Direct URL kurulum desteği ve Office 365 ProPlus eklendi; WinGet ilerleme çubuğu düzeltildi.",
+      "Katalog 74 doğrulanmış uygulama ve 9 hazır kurulum profiliyle güncellendi."
+    ],
+    "en": [
+      "Post-Format Wizard ([21]): 5-step flow covering restore point, debloat, UI tweaks, and power plan.",
+      "Debloat & Privacy Center ([22]): Removes unwanted built-in apps and disables telemetry and ad tasks.",
+      "Added Direct URL install support and Office 365 ProPlus; fixed the WinGet progress bar.",
+      "Updated catalog to 74 verified apps and 9 preset setup profiles."
+    ]
+  },
+  "faq": [
+    {
+      "id": "defender",
+      "question": {
+        "tr": "Windows Defender veya SmartScreen uyarı verirse ne yapmalıyım?",
+        "en": "What if Windows Defender or SmartScreen shows a warning?"
+      },
+      "answer": {
+        "tr": "İmzasız açık kaynak PowerShell betiklerinde zaman zaman uyarı görülebilir. Tüm kaynak kodu GitHub'da açıktır; çalıştırmadan önce Start-AAU.ps1 dosyasını inceleyebilirsiniz.",
+        "en": "Unsigned open-source PowerShell scripts can occasionally trigger warnings. The entire source code is public on GitHub, so you can review Start-AAU.ps1 before running it."
+      }
+    },
+    {
+      "id": "backups",
+      "question": {
+        "tr": "Güncelleme yaparken yedeklerim veya log kayıtlarım silinir mi?",
+        "en": "Will updating delete my backups or log files?"
+      },
+      "answer": {
+        "tr": "Hayır. Güncelleme sırasında logs/, reports/ ve data/backups/ klasörleri korunur; yalnızca uygulama dosyaları yenilenir.",
+        "en": "No. Updates preserve your logs/, reports/, and data/backups/ folders and only refresh the application files."
+      }
+    },
+    {
+      "id": "windows-home",
+      "question": {
+        "tr": "Windows 10 veya Windows 11 Home sürümünde çalışır mı?",
+        "en": "Does it work on Windows 10 or Windows 11 Home?"
+      },
+      "answer": {
+        "tr": "Evet. Windows 10 (1809+) ve Windows 11'in Home dahil tüm 64-bit sürümleriyle uyumludur. Kullanıcı yönetimi de Home uyumludur.",
+        "en": "Yes. It supports Windows 10 (1809+) and all 64-bit editions of Windows 11, including Home."
+      }
+    },
+    {
+      "id": "winget",
+      "question": {
+        "tr": "Bilgisayarımda WinGet kurulu değilse ne olur?",
+        "en": "What if WinGet is not installed on my PC?"
+      },
+      "answer": {
+        "tr": "AAU her açılışta WinGet sürümünü kontrol eder; eksik veya eskiyse resmi microsoft/winget-cli sürümünden kurulum veya güncelleme yapar.",
+        "en": "AAU checks WinGet at launch and installs or updates it from the official microsoft/winget-cli release if missing or outdated."
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ardaustunel55.github.io/AAU_Web_Sitesi/sitemap.xml

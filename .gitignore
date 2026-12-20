@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Build output (deployed via GitHub Actions)
+dist/
+
+# Local environment files (never commit secrets or endpoints)
+.env
+.env.*
+!.env.example
+
+# Logs and caches
+*.log
+npm-debug.log*
+.vite/
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+.tmp.driveupload/

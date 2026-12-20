@@ -1,0 +1,141 @@
+{
+  "featured": [
+    {
+      "id": "app-installer",
+      "icon": "PackageCheck",
+      "accent": "blue",
+      "tag": { "tr": "Menü 01", "en": "Menu 01" },
+      "title": { "tr": "WinGet ile toplu uygulama kurulumu", "en": "Batch WinGet app installer" },
+      "description": {
+        "tr": "Tarayıcı, ofis, medya, geliştirici ve oyun platformlarından oluşan 74 doğrulanmış uygulamayı WinGet, Microsoft Store ve doğrudan bağlantılarla tek seferde sessizce kurar.",
+        "en": "Silently installs 74 verified apps—browsers, office, media, dev tools, and gaming launchers—in one queue via WinGet, Microsoft Store, and direct URLs."
+      },
+      "highlights": {
+        "tr": ["74 uygulama", "8 kategori", "Sessiz kurulum"],
+        "en": ["74 apps", "8 categories", "Silent install"]
+      }
+    },
+    {
+      "id": "post-format-wizard",
+      "icon": "Wand2",
+      "accent": "mint",
+      "tag": { "tr": "Menü 21", "en": "Menu 21" },
+      "title": { "tr": "Format sonrası kurulum sihirbazı", "en": "Post-format setup wizard" },
+      "description": {
+        "tr": "Temiz Windows 10 veya 11 kurulumunun ardından geri yükleme noktası alma, debloat, arayüz ayarları, güç planı ve profil bazlı program kurulumunu 5 adımlı rehberle tamamlar.",
+        "en": "After a clean Windows 10 or 11 install, runs a 5-step guided flow: restore point, debloat, UI tweaks, power plan, and profile app deployment."
+      },
+      "highlights": {
+        "tr": ["5 adımlı akış", "Geri yükleme noktası", "Otomatik sıralama"],
+        "en": ["5-step flow", "Restore point", "Guided setup"]
+      }
+    },
+    {
+      "id": "privacy-debloat",
+      "icon": "ShieldCheck",
+      "accent": "amber",
+      "tag": { "tr": "Menü 22", "en": "Menu 22" },
+      "title": { "tr": "Windows gizlilik ve debloat", "en": "Windows privacy & debloat" },
+      "description": {
+        "tr": "Gereksiz yerleşik Windows uygulamalarını kaldırır; telemetri, öneri reklamları, Copilot/Widgets arka plan görevleri ve zorunlu güncelleme yeniden başlatmalarını kontrol altına alır.",
+        "en": "Removes unwanted built-in Windows apps and disables telemetry, suggested ads, Copilot/Widgets background tasks, and forced update reboots."
+      },
+      "highlights": {
+        "tr": ["Telemetri kapatma", "Bloatware temizliği", "Güncelleme kontrolü"],
+        "en": ["Telemetry off", "Bloatware cleanup", "Update control"]
+      }
+    },
+    {
+      "id": "system-management",
+      "icon": "SlidersHorizontal",
+      "accent": "purple",
+      "tag": { "tr": "Menü 02–15", "en": "Menu 02–15" },
+      "title": { "tr": "Sistem bakımı ve performans araçları", "en": "System maintenance & tuning" },
+      "description": {
+        "tr": "Kayıt defteri artığı temizliği, otomatik GPU sürücü yardımcısı, ağ sıfırlama, Windows Defender dışlama yönetimi ve oyun/güç planı optimizasyonlarını tek merkezde sunar.",
+        "en": "Combines leftover registry cleanup, GPU driver helper, network reset, Windows Defender exclusions, and gaming/power plan tuning in one place."
+      },
+      "highlights": {
+        "tr": ["Artık temizliği", "GPU ve ağ araçları", "Güç & oyun ayarları"],
+        "en": ["Registry cleanup", "GPU & network", "Power & gaming"]
+      }
+    },
+    {
+      "id": "profile-management",
+      "icon": "Layers",
+      "accent": "teal",
+      "tag": { "tr": "9 profil", "en": "9 profiles" },
+      "title": { "tr": "Hazır Windows kurulum profilleri", "en": "Preset Windows setup profiles" },
+      "description": {
+        "tr": "Temel, Tam Kurulum, Ofis, Geliştirici, Oyuncu, Tasarım ve Sistem Uzmanı profillerinden birini seçerek tek tek işaretlemeden tüm paketleri topluca kurabilirsiniz.",
+        "en": "Choose Basic, Full, Office, Developer, Gamer, Creator, or SysAdmin bundles to deploy curated app lists instead of picking apps one by one."
+      },
+      "highlights": {
+        "tr": ["Senaryo bazlı", "Özelleştirilebilir", "JSON tabanlı"],
+        "en": ["Use-case lists", "Customizable", "Plain JSON"]
+      }
+    }
+  ],
+  "secondary": [
+    {
+      "id": "winget-engine",
+      "icon": "Terminal",
+      "accent": "sky",
+      "title": { "tr": "Otomatik WinGet kontrolü", "en": "Automatic WinGet check" },
+      "description": {
+        "tr": "Açılışta WinGet sürümünü denetler; eksik veya eskiyse resmi microsoft/winget-cli sürümünden kurar.",
+        "en": "Checks WinGet status at launch and installs or updates from official microsoft/winget-cli."
+      }
+    },
+    {
+      "id": "program-manager",
+      "icon": "Trash2",
+      "accent": "rose",
+      "title": { "tr": "Program kaldırma & artık temizliği", "en": "Uninstaller & leftover cleanup" },
+      "description": {
+        "tr": "Kurulu yazılımları kaldırırken arkalarında bıraktıkları kayıt defteri anahtarlarını da temizler.",
+        "en": "Uninstalls applications and removes leftover Windows registry keys automatically."
+      }
+    },
+    {
+      "id": "backup-recovery",
+      "icon": "ArchiveRestore",
+      "accent": "mint",
+      "title": { "tr": "Wi-Fi ve veri yedekleme", "en": "Wi-Fi & data backup" },
+      "description": {
+        "tr": "Wi-Fi profillerini yedekleyip geri yükler; güncellemeler sırasında log, rapor ve katalog yedeklerini korur.",
+        "en": "Backs up and restores Wi-Fi profiles while keeping logs, reports, and backups safe during updates."
+      }
+    },
+    {
+      "id": "system-diagnostics",
+      "icon": "Cpu",
+      "accent": "amber",
+      "title": { "tr": "Donanım raporu ve onarım", "en": "Hardware report & repair" },
+      "description": {
+        "tr": "CPU, RAM ve disk envanter raporu üretir, Windows Update indirme önbelleğini sıfırlar.",
+        "en": "Generates CPU, RAM, and disk inventory reports and resets the Windows Update download cache."
+      }
+    },
+    {
+      "id": "admin-panel",
+      "icon": "Database",
+      "accent": "purple",
+      "title": { "tr": "13 araçlık Yönetici Paneli", "en": "13-tool Admin Panel" },
+      "description": {
+        "tr": "JSON uygulama kataloğu düzenleme, profil yönetimi, konsol içi log okuyucu ve modül sağlığı kontrolü.",
+        "en": "JSON catalog CRUD, profile management, built-in log viewer, and PowerShell module health checks."
+      }
+    },
+    {
+      "id": "ui-personalization",
+      "icon": "MonitorCog",
+      "accent": "teal",
+      "title": { "tr": "Windows 10/11 görünüm ayarları", "en": "Windows 10/11 appearance" },
+      "description": {
+        "tr": "Koyu tema, dosya uzantılarını gösterme, Windows 11 görev çubuğu hizalama ve klasik sağ tık menüsü.",
+        "en": "Dark mode, file extensions, Windows 11 taskbar alignment, and classic right-click context menu."
+      }
+    }
+  ]
+}

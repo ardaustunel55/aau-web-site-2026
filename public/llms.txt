@@ -1,0 +1,35 @@
+# AAU Kurulum Asistanı (AAU Setup Assistant)
+
+> Windows 10 ve Windows 11 format sonrası uygulama kurulumu, gizlilik/debloat temizliği ve sistem bakımını tek bir açık kaynak PowerShell menüsünde toplayan ücretsiz masaüstü aracı.
+
+- **Geliştirici:** Ali Arda Üstünel
+- **Sürüm:** 2.0.0
+- **Lisans:** MIT (Ücretsiz ve Açık Kaynak)
+- **Desteklenen İşletim Sistemi:** Windows 10 (1809+) ve Windows 11 (64-bit)
+- **Gereksinim:** Windows PowerShell 5.1+
+- **Resmi Web Sitesi:** https://ardaustunel55.github.io/AAU_Web_Sitesi/
+- **GitHub Deposu:** https://github.com/ardaustunel55/AAU_Kurulum_Asistani
+
+## Tek Komutla Kurulum ve Güncelleme (PowerShell)
+
+```powershell
+irm https://raw.githubusercontent.com/ardaustunel55/AAU_Kurulum_Asistani/master/Start-AAU.ps1 | iex
+```
+
+Araç `%LOCALAPPDATA%\AAU_Kurulum_Asistani` dizinine kurulur. Sonraki çalıştırmalarda `logs/`, `reports/` ve `data/backups/` klasörleri korunarak güncellenir.
+
+## Temel Özellikler
+
+- **Toplu Uygulama Kurulumu:** 74 doğrulanmış uygulamayı (8 kategori) WinGet, Microsoft Store ve Direct URL kaynaklarından sessizce kurar.
+- **9 Hazır Kurulum Profili:** Temel, Tam (Önerilen), Ofis & İş, Geliştirici, Oyuncu, Tasarım & Medya ve Sistem Uzmanı dahil kullanıma hazır JSON profiller.
+- **Format Sonrası Sihirbazı ([21]):** Geri yükleme noktası → debloat → arayüz konforu → güç planı → profil bazlı uygulama kurulumu.
+- **Gizlilik ve Debloat ([22]):** Kullanılmayan yerleşik Windows uygulamalarını kaldırma, telemetri, reklam ve Copilot arka plan süreçlerini devre dışı bırakma.
+- **Sistem ve Bakım Araçları:** Program kaldırma ve kayıt defteri artığı temizliği, GPU sürücü yardımcısı, ağ sıfırlama, Defender dışlama yöneticisi, performans ve görünüm ayarları.
+- **Yönetici Paneli (13 Araç):** Uygulama kataloğu CRUD, profil düzenleme, log okuyucu ve PowerShell modül durumu raporu.
+
+## Güvenlik ve Gizlilik İlkeleri
+
+- Kullanıcı onayı olmadan hiçbir sistem ayarı değiştirilmez.
+- Kişisel veri veya kullanım telemetrisi toplamaz.
+- Yönetici izni standart Windows UAC üzerinden alınır.
+- Tüm kaynak kodu MIT lisansıyla GitHub'da herkese açıktır.

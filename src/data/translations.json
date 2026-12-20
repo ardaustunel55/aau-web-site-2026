@@ -1,0 +1,318 @@
+{
+  "tr": {
+    "seo": {
+      "title": "AAU Kurulum Asistanı — Windows Format Sonrası Otomatik Kurulum ve Sistem Aracı",
+      "description": "AAU Kurulum Asistanı, Windows 10 ve Windows 11 format sonrası 74 doğrulanmış uygulamayı WinGet ile tek seferde kuran, gizlilik ve debloat ayarlarını yöneten ücretsiz ve açık kaynak PowerShell aracıdır."
+    },
+    "nav": {
+      "home": "Ana Sayfa",
+      "features": "Özellikler",
+      "about": "Hakkında",
+      "contact": "İletişim",
+      "github": "GitHub",
+      "mainMenu": "Ana menü",
+      "mobileMenu": "Mobil menü",
+      "openMenu": "Menüyü aç",
+      "closeMenu": "Menüyü kapat"
+    },
+    "hero": {
+      "eyebrow": "⚡ v2.0.0 · Windows 10 ve 11 · Ücretsiz & Açık Kaynak",
+      "slogan": "Kurulumla sen uğraşma, AAU halletsin.",
+      "subtitle": "Windows format sonrası programları tek tek indirip kurma derdine son. 74 doğrulanmış uygulamayı WinGet ile sessizce kur, gereksiz Windows uygulamalarını temizle ve sistem bakımını tek PowerShell aracından yönet.",
+      "ctaGithub": "GitHub'da Gör",
+      "ctaExplore": "Özellikleri İncele",
+      "previewBtn": "Önizlemeyi Oynat",
+      "previewCaption": "🖥️ AAU Kurulum Asistanı v2.0.0 — Windows 10 & 11 PowerShell ana menüsü",
+      "previewModalTitle": "AAU Kurulum Asistanı — Hızlı Önizleme",
+      "previewSlides": [
+        { "src": "images/screenshots/ana_menu.jpg", "label": "Güncel v2.0.0 Ana Menü (22 araç)" },
+        { "src": "images/screenshots/acilis.jpg", "label": "Başlangıç & WinGet kontrolü" },
+        { "src": "images/screenshots/yonetici_menu.jpg", "label": "Yönetici Paneli (katalog & loglar)" },
+        { "src": "images/screenshots/yonetici_acilis.jpg", "label": "Yönetici Paneli açılışı" }
+      ],
+      "previewPlay": "Oynat",
+      "previewPause": "Duraklat",
+      "previewClose": "Kapat",
+      "keyboardHint": "← → ok tuşlarıyla sekmeler arasında geçebilirsiniz"
+    },
+    "features": {
+      "eyebrow": "🧩 Özellikler",
+      "title": "Windows format sonrası ihtiyaç duyacağın her araç tek menüde",
+      "subtitle": "AAU Kurulum Asistanı; toplu uygulama kurulumu, gizlilik/debloat temizliği, hazır kurulum profilleri ve sistem bakım otomasyonlarını tek bir açık kaynak PowerShell arayüzünde birleştirir.",
+      "secondaryTitle": "Yerleşik sistem ve bakım araçları",
+      "secondarySubtitle": "Kullanıcı ve yönetici panelinde yer alan günlük bakım, onarım ve kişiselleştirme yardımcıları."
+    },
+    "install": {
+      "eyebrow": "💻 Hızlı Kurulum",
+      "title": "PowerShell üzerinden tek komutla kurun",
+      "subtitle": "Windows 10 (1809+) ve Windows 11 bilgisayarınızda PowerShell'i açıp aşağıdaki komutu yapıştırmanız yeterli. Kurulu sürüm varsa log ve yedekleriniz korunarak otomatik güncellenir.",
+      "terminalTitle": "Windows PowerShell — Kurulum & Güncelleme",
+      "copy": "Kopyala",
+      "copied": "Kopyalandı",
+      "copySuccess": "✅ Panoya kopyalandı — PowerShell'e yapıştırıp Enter'a basın.",
+      "copyError": "Kopyalanamadı — komutu elle seçip kopyalayabilirsiniz.",
+      "terminalHint": "Kopyalamak için komuta veya butona tıklayın.",
+      "guideTitle": "🚀 3 adımda kurulum",
+      "steps": [
+        {
+          "title": "Windows PowerShell'i açın",
+          "desc": "Başlat menüsüne PowerShell yazıp çalıştırın; ekstra kurulum dosyası gerekmez."
+        },
+        {
+          "title": "Tek satır komutu yapıştırın",
+          "desc": "Kopyaladığınız resmi Start-AAU.ps1 komutunu yapıştırıp Enter'a basın."
+        },
+        {
+          "title": "Profilinizi seçip başlatın",
+          "desc": "Menü otomatik açılır; sonraki güncellemelerde yedek ve kayıtlarınız korunur."
+        }
+      ],
+      "stats": {
+        "apps": "uygulama",
+        "profiles": "hazır profil",
+        "windows": "Sistem",
+        "license": "Lisans"
+      }
+    },
+    "about": {
+      "eyebrow": "ℹ️ Hakkında",
+      "title": "AAU Kurulum Asistanı nedir?",
+      "subtitle": "Windows 10 ve 11 format sonrası kurulum sürecini hızlandırmak ve güvenli hale getirmek için geliştirilen ücretsiz, MIT lisanslı açık kaynak PowerShell aracı.",
+      "storyTitle": "💡 Neden geliştirildi?",
+      "storyP1": "Temiz bir Windows formatından sonra onlarca web sitesini tek tek açıp kurulum dosyası indirmek, gereksiz yerleşik uygulamaları temizlemek ve sistem ayarlarını tekrar yapmak saatler alıyor ve hataya açık hale geliyor.",
+      "storyP2": "AAU Kurulum Asistanı tüm bu tekrarlayan adımları tek bir şeffaf, okunabilir ve modüler PowerShell aracında toplar. Onayınız olmadan hiçbir sistem ayarını değiştirmez, yapılan işlemleri yerel log dosyasına kaydeder ve tüm kaynak kodu GitHub üzerinden herkese açıktır.",
+      "principlesTitle": "🛡️ Güvenlik ve gizlilik ilkeleri",
+      "principles": [
+        "Kullanıcı onayı olmadan hiçbir sistem ayarını değiştirmez",
+        "Kişisel veri, analitik veya kullanım telemetrisi toplamaz",
+        "Yönetici yetkisini yalnızca standart Windows UAC üzerinden alır",
+        "MIT lisansıyla ücretsiz, şeffaf ve tamamen açık kaynaklıdır"
+      ],
+      "facts": {
+        "version": "Sürüm",
+        "platform": "İşletim Sistemi",
+        "stack": "Altyapı",
+        "license": "Lisans"
+      },
+      "sourceCodeBtn": "GitHub kaynak kodu",
+      "licenseBtn": "MIT Lisansı",
+      "changelogTitle": "Sürüm notları (v2.0.0)",
+      "changelogSubtitle": "Son sürümde eklenen başlıca yenilikler",
+      "faqTitle": "Sık sorulan sorular",
+      "faqSubtitle": "Kurulum, güvenlik ve uyumluluk hakkında kısa yanıtlar"
+    },
+    "contact": {
+      "eyebrow": "✉️ İletişim & Destek",
+      "title": "İletişim",
+      "subtitle": "AAU Kurulum Asistanı hakkında soru sormak, hata bildirmek veya yeni uygulama/özellik önermek için formu doldurabilir ya da GitHub Issues üzerinden kayıt açabilirsiniz.",
+      "nameLabel": "Adınız",
+      "namePlaceholder": "Adınız soyadınız",
+      "emailLabel": "E-posta",
+      "emailPlaceholder": "ornek@mail.com",
+      "subjectLabel": "Konu",
+      "subjects": {
+        "general": "💬 Genel iletişim",
+        "bug": "🐛 Hata bildirimi",
+        "feature": "✨ Özellik / uygulama önerisi",
+        "other": "📩 Diğer"
+      },
+      "messageLabel": "Mesaj",
+      "messagePlaceholder": "Sorunuzu, karşılaştığınız hatayı veya önerinizi kısaca yazabilirsiniz...",
+      "submit": "Mesajı gönder",
+      "sending": "Gönderiliyor...",
+      "waitLabel": "Tekrar gönder",
+      "privacyNote": "Bilgileriniz yalnızca mesajınıza dönüş yapmak için kullanılır.",
+      "errors": {
+        "nameRequired": "Lütfen adınızı yazın.",
+        "emailRequired": "Lütfen e-posta adresinizi yazın.",
+        "emailInvalid": "Lütfen geçerli bir e-posta adresi girin.",
+        "messageRequired": "Lütfen en az 10 karakterlik bir mesaj yazın."
+      },
+      "successMessage": "Mesajınız ulaştı, teşekkürler. En kısa sürede dönüş yapılacaktır.",
+      "submitError": "Mesaj şu an gönderilemedi. Biraz sonra tekrar deneyin veya GitHub Issues kullanın.",
+      "unconfiguredNotice": "Form bağlantısı henüz yapılandırılmadı. Hata bildirimi ve önerilerinizi sağdaki GitHub Issues bağlantılarından iletebilirsiniz.",
+      "githubCardTitle": "GitHub Issues",
+      "githubCardDesc": "Teknik hatalar, yeni paket istekleri ve özellik önerileri için en hızlı takip kanalı GitHub.",
+      "bugReportBtn": "Hata bildir",
+      "bugReportDesc": "Çalışmayan bir adım varsa kayıt açın",
+      "featureRequestBtn": "Özellik öner",
+      "featureRequestDesc": "Yeni araç veya WinGet uygulaması isteyin",
+      "socialLabel": "Bizi sosyal medyada takip edin"
+    },
+    "socialBanner": {
+      "eyebrow": "📱 Topluluk & Güncellemeler",
+      "title": "Bizi sosyal medyada da takip edin",
+      "subtitle": "Yeni sürümler, kurulum ipuçları ve güncellemelerden haberdar olmak için Instagram hesabımızı ve GitHub depomuzu takip edebilirsiniz.",
+      "instagramBtn": "Instagram'da Takip Et",
+      "githubBtn": "GitHub'da İncele"
+    },
+    "footer": {
+      "tagline": "Windows 10 & 11 format sonrası açık kaynak kurulum ve sistem aracı.",
+      "rights": "MIT Lisansı",
+      "followLabel": "Bizi takip edin:"
+    },
+    "notFound": {
+      "title": "Sayfa bulunamadı",
+      "description": "Aradığınız sayfa burada yok ya da adresi değişmiş olabilir.",
+      "backHome": "Ana sayfaya dön"
+    }
+  },
+  "en": {
+    "seo": {
+      "title": "AAU Setup Assistant — Open-Source Post-Format Windows Setup & Utility Tool",
+      "description": "AAU Setup Assistant is a free, MIT-licensed PowerShell tool for Windows 10 and 11 that installs 74 verified apps via WinGet, handles privacy debloating, and streamlines system maintenance."
+    },
+    "nav": {
+      "home": "Home",
+      "features": "Features",
+      "about": "About",
+      "contact": "Contact",
+      "github": "GitHub",
+      "mainMenu": "Main navigation",
+      "mobileMenu": "Mobile navigation",
+      "openMenu": "Open menu",
+      "closeMenu": "Close menu"
+    },
+    "hero": {
+      "eyebrow": "⚡ v2.0.0 · Windows 10 & 11 · Free & Open Source",
+      "slogan": "Skip the setup hassle. Let AAU handle it.",
+      "subtitle": "Stop downloading Windows installers one by one after a format. Silently install 74 verified apps via WinGet, remove Windows bloat, and run maintenance from one open-source PowerShell assistant.",
+      "ctaGithub": "View on GitHub",
+      "ctaExplore": "Explore Features",
+      "previewBtn": "Play Preview",
+      "previewCaption": "🖥️ AAU Setup Assistant v2.0.0 — Windows 10 & 11 PowerShell main menu",
+      "previewModalTitle": "AAU Setup Assistant — Quick Preview",
+      "previewSlides": [
+        { "src": "images/screenshots/ana_menu.jpg", "label": "v2.0.0 Main Menu (22 tools)" },
+        { "src": "images/screenshots/acilis.jpg", "label": "Startup & WinGet check" },
+        { "src": "images/screenshots/yonetici_menu.jpg", "label": "Admin Panel (catalog & logs)" },
+        { "src": "images/screenshots/yonetici_acilis.jpg", "label": "Admin Panel startup" }
+      ],
+      "previewPlay": "Play",
+      "previewPause": "Pause",
+      "previewClose": "Close",
+      "keyboardHint": "Use ← → arrow keys to switch tabs"
+    },
+    "features": {
+      "eyebrow": "🧩 Features",
+      "title": "Every post-format Windows tool in one menu",
+      "subtitle": "AAU Setup Assistant combines batch app installation, privacy and debloating, preset setup profiles, and system maintenance inside one transparent PowerShell interface.",
+      "secondaryTitle": "Built-in system & maintenance utilities",
+      "secondarySubtitle": "Everyday repair, backup, and customization helpers across the user and admin panels."
+    },
+    "install": {
+      "eyebrow": "💻 Quick Install",
+      "title": "Install with one PowerShell command",
+      "subtitle": "Open PowerShell on Windows 10 (1809+) or Windows 11 and paste the command below. Existing installations update automatically while preserving logs and backups.",
+      "terminalTitle": "Windows PowerShell — Install & Update",
+      "copy": "Copy",
+      "copied": "Copied",
+      "copySuccess": "✅ Copied — paste into PowerShell and press Enter.",
+      "copyError": "Could not copy — please select and copy the command manually.",
+      "terminalHint": "Click the command or button to copy.",
+      "guideTitle": "🚀 Setup in 3 steps",
+      "steps": [
+        {
+          "title": "Open Windows PowerShell",
+          "desc": "Search PowerShell in the Start menu and launch it—no manual download needed."
+        },
+        {
+          "title": "Paste the one-line command",
+          "desc": "Paste the official Start-AAU.ps1 command and press Enter."
+        },
+        {
+          "title": "Pick a profile and run",
+          "desc": "The interactive menu opens; updates keep all logs and backups intact."
+        }
+      ],
+      "stats": {
+        "apps": "apps",
+        "profiles": "preset profiles",
+        "windows": "OS",
+        "license": "License"
+      }
+    },
+    "about": {
+      "eyebrow": "ℹ️ About",
+      "title": "What is AAU Setup Assistant?",
+      "subtitle": "A free, MIT-licensed open-source PowerShell assistant built to make post-format Windows 10 and 11 setup fast, repeatable, and transparent.",
+      "storyTitle": "💡 Why it was built",
+      "storyP1": "After every clean Windows reinstall, visiting dozens of websites to grab installers, removing preinstalled bloatware, and repeating the same system tweaks takes hours and invites mistakes.",
+      "storyP2": "AAU Setup Assistant turns that entire routine into a readable, modular PowerShell tool. It never changes system settings without asking first, records actions in local logs, and keeps every line of code open on GitHub.",
+      "principlesTitle": "🛡️ Security & privacy principles",
+      "principles": [
+        "No system changes without explicit user confirmation",
+        "Zero personal data, tracking, or telemetry collection",
+        "Uses standard Windows UAC elevation only when needed",
+        "Free, transparent, and open source under the MIT License"
+      ],
+      "facts": {
+        "version": "Version",
+        "platform": "Operating System",
+        "stack": "Stack",
+        "license": "License"
+      },
+      "sourceCodeBtn": "GitHub source code",
+      "licenseBtn": "MIT License",
+      "changelogTitle": "Release notes (v2.0.0)",
+      "changelogSubtitle": "Highlights added in the latest version",
+      "faqTitle": "Frequently asked questions",
+      "faqSubtitle": "Quick answers on setup, safety, and compatibility"
+    },
+    "contact": {
+      "eyebrow": "✉️ Contact & Support",
+      "title": "Contact",
+      "subtitle": "Use the form below for questions, bug reports, or new app and feature suggestions—or open an issue directly on GitHub.",
+      "nameLabel": "Name",
+      "namePlaceholder": "Your name",
+      "emailLabel": "Email",
+      "emailPlaceholder": "you@example.com",
+      "subjectLabel": "Topic",
+      "subjects": {
+        "general": "💬 General inquiry",
+        "bug": "🐛 Bug report",
+        "feature": "✨ Feature / app request",
+        "other": "📩 Other"
+      },
+      "messageLabel": "Message",
+      "messagePlaceholder": "Describe your question, bug, or idea...",
+      "submit": "Send message",
+      "sending": "Sending...",
+      "waitLabel": "Send again",
+      "privacyNote": "Only used to reply to your message.",
+      "errors": {
+        "nameRequired": "Please enter your name.",
+        "emailRequired": "Please enter your email.",
+        "emailInvalid": "Please enter a valid email address.",
+        "messageRequired": "Please write at least 10 characters."
+      },
+      "successMessage": "Thanks, your message has been sent.",
+      "submitError": "Couldn't send right now. Please try again later or open a GitHub issue.",
+      "unconfiguredNotice": "The contact form endpoint isn't connected yet. Please open an issue on GitHub using the links on the right.",
+      "githubCardTitle": "GitHub Issues",
+      "githubCardDesc": "The fastest place to track technical bugs, new package requests, and feature ideas.",
+      "bugReportBtn": "Report a bug",
+      "bugReportDesc": "Open an issue for something broken",
+      "featureRequestBtn": "Suggest a feature",
+      "featureRequestDesc": "Request a new tool or WinGet app",
+      "socialLabel": "Follow us on social media"
+    },
+    "socialBanner": {
+      "eyebrow": "📱 Community & Updates",
+      "title": "Follow us on social media",
+      "subtitle": "Stay up to date with new releases, setup tips, and updates on our Instagram account and GitHub repository.",
+      "instagramBtn": "Follow on Instagram",
+      "githubBtn": "View on GitHub"
+    },
+    "footer": {
+      "tagline": "Open-source post-format setup and system tool for Windows 10 & 11.",
+      "rights": "MIT License",
+      "followLabel": "Follow us:"
+    },
+    "notFound": {
+      "title": "Page not found",
+      "description": "The page you're looking for isn't here or has moved.",
+      "backHome": "Back home"
+    }
+  }
+}

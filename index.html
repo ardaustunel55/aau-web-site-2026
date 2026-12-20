@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AAU Kurulum Asistanı — Windows Format Sonrası Otomatik Kurulum ve Sistem Aracı</title>
+    <meta
+      name="description"
+      content="AAU Kurulum Asistanı, Windows 10 ve Windows 11 format sonrası 74 doğrulanmış uygulamayı WinGet ile tek seferde kuran, gizlilik ve debloat ayarlarını yöneten ücretsiz ve açık kaynak PowerShell aracıdır."
+    />
+    <meta name="author" content="Ali Arda Üstünel" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; base-uri 'self'; object-src 'none'; form-action 'self' https://formspree.io https://api.web3forms.com https://formsubmit.co; script-src 'self' https://gc.zgo.at; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://*.goatcounter.com; connect-src 'self' https://formspree.io https://api.web3forms.com https://formsubmit.co https://*.goatcounter.com; upgrade-insecure-requests"
+    />
+    <meta name="theme-color" content="#0d1629" />
+    <link rel="canonical" href="https://ardaustunel55.github.io/AAU_Web_Sitesi/" />
+
+    <!-- Favicons (PNG + ICO for Chrome, Edge, Firefox, Safari, iOS, Android) -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=2" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png?v=2" />
+    <link rel="shortcut icon" type="image/x-icon" href="/favicon.ico?v=2" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="AAU Kurulum Asistanı" />
+    <meta property="og:url" content="https://ardaustunel55.github.io/AAU_Web_Sitesi/" />
+    <meta property="og:title" content="AAU Kurulum Asistanı — Windows Format Sonrası Otomatik Kurulum ve Sistem Aracı" />
+    <meta
+      property="og:description"
+      content="Windows 10 ve 11 için ücretsiz, MIT lisanslı PowerShell aracı: 74 uygulama, 9 hazır profil, Format Sonrası Sihirbazı, gizlilik ve debloat temizliği tek menüde."
+    />
+    <meta property="og:image" content="https://ardaustunel55.github.io/AAU_Web_Sitesi/images/og-cover.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="AAU Kurulum Asistanı logosu ve özellik özeti" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="AAU Kurulum Asistanı — Windows 10 & 11 Format Sonrası Asistanı" />
+    <meta
+      name="twitter:description"
+      content="WinGet ile 74 uygulama kurulumu, 9 hazır profil, gizlilik/debloat ve sistem bakım araçları tek açık kaynak PowerShell asistanında."
+    />
+    <meta name="twitter:image" content="https://ardaustunel55.github.io/AAU_Web_Sitesi/images/og-cover.png" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Structured Data for Search Engines & AI Assistants -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "SoftwareApplication",
+            "name": "AAU Kurulum Asistanı",
+            "alternateName": ["AAU Setup Assistant", "AAU Kurulum"],
+            "description": "AAU Kurulum Asistanı, Windows 10 ve Windows 11 format sonrası 74 doğrulanmış uygulamayı WinGet, Microsoft Store ve doğrudan bağlantılar üzerinden tek seferde kuran, gizlilik/debloat ayarlarını ve sistem bakım araçlarını tek menüde sunan ücretsiz ve açık kaynak (MIT) bir PowerShell masaüstü aracıdır.",
+            "operatingSystem": "Windows 10 (1809+), Windows 11 (64-bit)",
+            "applicationCategory": "UtilitiesApplication",
+            "softwareVersion": "2.0.0",
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            },
+            "license": "https://opensource.org/licenses/MIT",
+            "url": "https://ardaustunel55.github.io/AAU_Web_Sitesi/",
+            "sameAs": [
+              "https://www.instagram.com/aaukurulumasistani?utm_source=ig_web_button_share_sheet&bqrl=ZDNlZDc0MzIxNw=="
+            ],
+            "downloadUrl": "https://github.com/ardaustunel55/AAU_Kurulum_Asistani",
+            "codeRepository": "https://github.com/ardaustunel55/AAU_Kurulum_Asistani",
+            "image": "https://ardaustunel55.github.io/AAU_Web_Sitesi/images/og-cover.png",
+            "featureList": [
+              "74 doğrulanmış uygulamayı WinGet, Microsoft Store ve Direct URL üzerinden toplu ve sessiz kurulum",
+              "9 hazır kurulum profili (Temel, Tam, Ofis, Geliştirici, Oyuncu, Tasarım, Sistem Uzmanı)",
+              "5 adımlı Format Sonrası Sihirbazı (geri yükleme noktası, debloat, arayüz, güç planı, profil kurulumu)",
+              "Windows Gizlilik ve Debloat merkezi (telemetri, reklam, Copilot ve yerleşik uygulama temizliği)",
+              "Kayıt defteri artığı temizliği, GPU sürücü yardımcısı, ağ sıfırlama ve performans ayarları",
+              "13 araçlık Yönetici Paneli (katalog, profil, log ve modül yönetimi)"
+            ],
+            "author": {
+              "@type": "Person",
+              "name": "Ali Arda Üstünel",
+              "url": "https://github.com/ardaustunel55",
+              "sameAs": [
+                "https://github.com/ardaustunel55",
+                "https://www.instagram.com/arda.ustunel_55",
+                "https://www.linkedin.com/in/ali-arda-%C3%BCst%C3%BCnel-14b9132b"
+              ]
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "AAU Kurulum Asistanı nedir?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "AAU Kurulum Asistanı, Windows 10 ve Windows 11 format sonrası uygulama kurulumunu, gizlilik/debloat temizliğini ve sistem bakım araçlarını tek bir açık kaynak PowerShell menüsünde toplayan ücretsiz bir yardımcı araçtır."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "AAU Kurulum Asistanı nasıl kurulur ve güncellenir?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Windows PowerShell açılıp 'irm https://raw.githubusercontent.com/ardaustunel55/AAU_Kurulum_Asistani/master/Start-AAU.ps1 | iex' komutu çalıştırılır. Araç mevcutsa logs, reports ve yedek klasörleri korunarak güncellenir."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "AAU Kurulum Asistanı ücretsiz ve güvenli mi?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Evet. MIT lisansıyla tamamen ücretsiz ve açık kaynaktır. Kişisel veri toplamaz, kullanıcı onayı olmadan sistem ayarı değiştirmez ve tüm kaynak kodu GitHub üzerinden incelenebilir."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

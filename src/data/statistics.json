@@ -1,0 +1,8 @@
+{
+  "totalApps": 74,
+  "presetProfiles": 9,
+  "supportedWindows": "Windows 10 & 11",
+  "license": "MIT",
+  "sourceType": "manual",
+  "note": "Bu dosyadaki değerler manuel olarak güncellenebilir; toplam uygulama sayısı apps.json ile otomatik senkronize edilir."
+}
